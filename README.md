@@ -1,1 +1,1 @@
-This is just a pong clone I made just to prove I can. It's basic on p[urpose, no tutorial or AI was used, Its for the #20gameschallenge, which I'm completing over the next few months, just to get more programming skills under my belt.
+This is just a pong clone I made just to prove I can. It's basic on purpose, no tutorial or AI was used, Its for the #20gameschallenge, which I'm completing over the next few months, just to get more programming skills under my belt.
